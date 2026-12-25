@@ -22,12 +22,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           _JAVA_OPTIONS: -Djava.awt.headless=true
-        run: ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
+        run: ./gradlew :app:assembleDebug --stacktrace
       - uses: actions/upload-artifact@v7
         with:
           name: namespace-fix-debug
           path: |
             app/build/outputs/apk/debug/*.apk
-            app/build/outputs/apk/androidTest/debug/*.apk
           if-no-files-found: error
           retention-days: 3
