@@ -264,6 +264,7 @@ android {
     defaultConfig {
         applicationId = "app.morphe.manager"
         minSdk = 26
+        testInstrumentationRunner = "app.morphe.manager.verification.RootMountInstrumentation"
 
         versionName = version.toString()
 
