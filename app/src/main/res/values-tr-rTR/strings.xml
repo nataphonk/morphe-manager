@@ -1040,7 +1040,7 @@ Yamalar etkilenmez: yamalama kaynakları listesindeki her kaynak için ön sür�
     <!-- "%s" is the name of the code host, GitHub or GitLab -->
     <string name="settings_advanced_access_token_rejected">%s bu anahtarı reddetti. Süresi dolmuş veya iptal edilmiş olabilir</string>
     <!-- "%s" is the name of the code host, GitHub or GitLab -->
-    <string name="settings_advanced_access_token_unreachable">Bu anahtarı kontrol etmek için %s\'e ulaşılamadı</string>
+    <string name="settings_advanced_access_token_unreachable">Bu anahtarı kontrol etmek için %s\'a ulaşılamadı</string>
     <string name="settings_advanced_github_pat_export_include_label">Ayarları dışa aktarırken dahil et</string>
     <string name="settings_advanced_access_token_export_include_supporting">Anahtarlarınızı dışa aktarılan Morphe ayarlarına ekler</string>
     <string name="settings_advanced_access_token_export_warning">Anahtarlarınızı paylaşmayın. Eğer onları bir ayar dışa aktarımına dahil ederseniz, o dosyayı gizli tutun çünkü anahtarlarınızı içerir</string>

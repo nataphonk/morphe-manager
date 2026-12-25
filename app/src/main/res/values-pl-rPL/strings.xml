@@ -851,7 +851,7 @@ Odinstalowanie bezpowrotnie usunie wszystkie dane aplikacji"</string>
     <!-- Settings -->
     <string name="appearance">Wygląd</string>
     <string name="system">System</string>
-    <string name="automatic">Automatyczne</string>
+    <string name="automatic">Automatycznie</string>
     <!-- Settings - Appearance Tab - Background animation -->
     <string name="settings_appearance_background">Animacja tła</string>
     <string name="settings_appearance_background_description">Animacja odtwarzana w tle ekranów aplikacji</string>

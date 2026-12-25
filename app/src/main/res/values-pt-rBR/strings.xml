@@ -3,18 +3,18 @@
     <!-- Home Screen -->
     <string name="home_other_apps">Outros aplicativos</string>
     <string name="home_other_apps_action">Selecionar outros aplicativos</string>
-    <string name="home_not_patched_yet">Sem patch ainda</string>
-    <string name="home_unpatched_version_installed">Versão não modificada instalada</string>
+    <string name="home_not_patched_yet">Nenhum patch aplicado</string>
+    <string name="home_unpatched_version_installed">Versão não patcheada instalada</string>
     <string name="home_app_status_newer_version">Atualizar para %s</string>
-    <string name="home_app_status_newer_patches">Novas modificações</string>
+    <string name="home_app_status_newer_patches">Novos patches</string>
     <!-- Mark on the card of an app built for a device other than a phone -->
     <string name="form_factor_tv">TV</string>
     <!-- Named beside the other marks when one app has a build for a phone and for another device -->
     <string name="form_factor_mobile">Telefone</string>
     <string name="form_factor_automotive">Automotivo</string>
     <string name="home_no_patches_available">Nenhuma modificação disponível</string>
-    <string name="home_no_patches_for_build">Não há modificações para a build %s deste aplicativo</string>
-    <string name="home_no_patches_for_phone_build">Não há modificações para a build de telefone deste aplicativo</string>
+    <string name="home_no_patches_for_build">Não há patches para a build %s deste aplicativo</string>
+    <string name="home_no_patches_for_phone_build">Não há patches para a build de telefone deste aplicativo</string>
     <string name="home_app_hide_title">Ocultar este aplicativo?</string>
     <string name="home_more_apps_title">Mais aplicativos</string>
     <string name="home_more_apps_hide_title">Quer ocultar este cartão?</string>

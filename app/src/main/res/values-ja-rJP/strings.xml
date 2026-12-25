@@ -1025,7 +1025,7 @@ APK ファイルの取得元を選択してください"</string>
     <string name="settings_advanced_strip_unused_libs">デバイスのアーキテクチャに最適化</string>
     <string name="settings_advanced_strip_unused_libs_description">パッチ適用済みアプリおよび保存済みオリジナル アプリから、未使用のネイティブ ライブラリと APK 分割ファイルを削除します</string>
     <!-- Settings - Advanced Tab - Access Token Settings -->
-    <string name="settings_advanced_access_tokens">アクセストークン</string>
+    <string name="settings_advanced_access_tokens">アクセス トークン</string>
     <string name="settings_advanced_github_pat_summary">プルリクエストのソースやプライベート リポジトリを利用できるようにします</string>
     <string name="settings_advanced_github_pat_description">プルリクエストのソースやプライベート リポジトリを利用し、GitHub の API 利用制限を緩和するために使用します</string>
     <string name="settings_advanced_gitlab_pat_description">プライベートな GitLab リポジトリのソース用</string>
